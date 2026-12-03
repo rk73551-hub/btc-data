@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T10:59:19.669468+00:00",
+  "generated_utc": "2026-12-03T13:15:32.459663+00:00",
   "schema": "btc-data-report-v1",
   "status": {
     "ok": true,
@@ -10,36 +10,36 @@
     "dashboard": {
       "ok": true,
       "version": "dash-2025-08-31-atomic-03",
-      "updated": "2026-12-02T10:59:19.243Z",
+      "updated": "2026-12-03T13:15:31.922Z",
       "count": 20000,
-      "latest_time_utc": "2026-12-02T10:00:00.000Z",
-      "latest_time_ny": "12/2/2026 05:00:00",
-      "latest_close": 59546.83,
-      "latest_rsi14": 41.21,
-      "latest_composite": -0.2592,
-      "latest_label": "neutral",
-      "day_open": 59546.83,
-      "day_high": 59546.83,
-      "day_low": 59546.83,
-      "day_close": 59546.83,
-      "day_volume": 152.6508,
+      "latest_time_utc": "2026-12-03T13:00:00.000Z",
+      "latest_time_ny": "12/3/2026 08:00:00",
+      "latest_close": 51338.55,
+      "latest_rsi14": 10.58,
+      "latest_composite": -0.5868,
+      "latest_label": "bearish",
+      "day_open": 52798.5,
+      "day_high": 52798.5,
+      "day_low": 51294.88,
+      "day_close": 51338.55,
+      "day_volume": 12103.8917,
       "prev_close": null,
       "change_pct": null,
-      "h24_high": 61153.93,
-      "h24_low": 59546.83,
+      "h24_high": 59733.3,
+      "h24_low": 51294.88,
       "d7_high": 61694.35,
-      "d7_low": 57997.97,
+      "d7_low": 51294.88,
       "d30_high": 80638.95,
-      "d30_low": 55704.83,
+      "d30_low": 51294.88,
       "counts_24h_bullish": 0,
-      "counts_24h_neutral": 24,
-      "counts_24h_bearish": 0,
+      "counts_24h_neutral": 23,
+      "counts_24h_bearish": 1,
       "counts_7d_bullish": 0,
-      "counts_7d_neutral": 168,
-      "counts_7d_bearish": 0,
+      "counts_7d_neutral": 167,
+      "counts_7d_bearish": 1,
       "counts_30d_bullish": 2,
-      "counts_30d_neutral": 718,
-      "counts_30d_bearish": 0
+      "counts_30d_neutral": 717,
+      "counts_30d_bearish": 1
     },
     "latest": {
       "ok": true,
@@ -47,20 +47,20 @@
       "count": 1,
       "rows": [
         {
-          "time_utc": "2026-12-02T10:00:00.000Z",
-          "time_ny": "12/2/2026 05:00:00",
-          "open": 59635.58,
-          "high": 59681.47,
-          "low": 59511.1,
-          "close": 59546.83,
-          "volume": 152.65083251,
-          "trend_score": -0.0028,
-          "momentum_score": -0.1759,
-          "volatility_score": -0.9715,
-          "volume_score": -0.599,
-          "composite_score": -0.2592,
-          "composite_label": "neutral",
-          "signal_events": null
+          "time_utc": "2026-12-03T13:00:00.000Z",
+          "time_ny": "12/3/2026 08:00:00",
+          "open": 51300,
+          "high": 51599.3,
+          "low": 51232.4,
+          "close": 51338.55,
+          "volume": 155.06741625,
+          "trend_score": -0.065,
+          "momentum_score": -0.7884,
+          "volatility_score": 1,
+          "volume_score": -0.907,
+          "composite_score": -0.5868,
+          "composite_label": "bearish",
+          "signal_events": "RSI<30"
         }
       ]
     },
@@ -69,63 +69,63 @@
       "version": "dash-2025-08-31-atomic-03",
       "summary": {
         "bars": 24,
-        "open_first": 61230.6,
-        "close_last": 59546.83,
-        "high": 61435.11,
-        "low": 59450.45,
-        "change_pct": -2.749883228320471,
-        "volume_sum": 10139.25412844,
-        "first_time_utc": "2026-12-01T11:00:00.000Z",
-        "last_time_utc": "2026-12-02T10:00:00.000Z"
+        "open_first": 59773.42,
+        "close_last": 51338.55,
+        "high": 60138.08,
+        "low": 50730.05,
+        "change_pct": -14.11140603967448,
+        "volume_sum": 36593.59646567,
+        "first_time_utc": "2026-12-02T14:00:00.000Z",
+        "last_time_utc": "2026-12-03T13:00:00.000Z"
       },
       "rows_tail": [
         {
-          "time_utc": "2026-12-02T08:00:00.000Z",
-          "time_ny": "12/2/2026 03:00:00",
-          "open": 60112.87,
-          "high": 60671.97,
-          "low": 59888.79,
-          "close": 60012.76,
-          "volume": 386.96714428,
-          "trend_score": 0.0011,
-          "momentum_score": -0.0254,
-          "volatility_score": -0.46,
-          "volume_score": -0.1597,
-          "composite_score": -0.0614,
+          "time_utc": "2026-12-03T11:00:00.000Z",
+          "time_ny": "12/3/2026 06:00:00",
+          "open": 52795.56,
+          "high": 53082.74,
+          "low": 52325.19,
+          "close": 52392.65,
+          "volume": 3177.582019,
+          "trend_score": -0.0586,
+          "momentum_score": -0.7662,
+          "volatility_score": 1,
+          "volume_score": 1,
+          "composite_score": 0.0584,
           "composite_label": "neutral",
-          "signal_events": null
+          "signal_events": "RSI<30"
         },
         {
-          "time_utc": "2026-12-02T09:00:00.000Z",
-          "time_ny": "12/2/2026 04:00:00",
-          "open": 60013.79,
-          "high": 60014.48,
-          "low": 59574.07,
-          "close": 59635.58,
-          "volume": 240.77778806,
-          "trend_score": -0.002,
-          "momentum_score": -0.1493,
-          "volatility_score": -0.3955,
-          "volume_score": -0.4698,
-          "composite_score": -0.2071,
+          "time_utc": "2026-12-03T12:00:00.000Z",
+          "time_ny": "12/3/2026 07:00:00",
+          "open": 52398.04,
+          "high": 52470.35,
+          "low": 50730.05,
+          "close": 51294.88,
+          "volume": 5470.82482619,
+          "trend_score": -0.0668,
+          "momentum_score": -0.7993,
+          "volatility_score": 1,
+          "volume_score": 1,
+          "composite_score": 0.0446,
           "composite_label": "neutral",
-          "signal_events": null
+          "signal_events": "RSI<30"
         },
         {
-          "time_utc": "2026-12-02T10:00:00.000Z",
-          "time_ny": "12/2/2026 05:00:00",
-          "open": 59635.58,
-          "high": 59681.47,
-          "low": 59511.1,
-          "close": 59546.83,
-          "volume": 152.65083251,
-          "trend_score": -0.0028,
-          "momentum_score": -0.1759,
-          "volatility_score": -0.9715,
-          "volume_score": -0.599,
-          "composite_score": -0.2592,
-          "composite_label": "neutral",
-          "signal_events": null
+          "time_utc": "2026-12-03T13:00:00.000Z",
+          "time_ny": "12/3/2026 08:00:00",
+          "open": 51300,
+          "high": 51599.3,
+          "low": 51232.4,
+          "close": 51338.55,
+          "volume": 155.06741625,
+          "trend_score": -0.065,
+          "momentum_score": -0.7884,
+          "volatility_score": 1,
+          "volume_score": -0.907,
+          "composite_score": -0.5868,
+          "composite_label": "bearish",
+          "signal_events": "RSI<30"
         }
       ]
     },
@@ -134,24 +134,24 @@
       "version": "dash-2025-08-31-atomic-03",
       "summary": {
         "count": 2160,
-        "latest_time_utc": "2026-12-02T10:00:00.000Z",
-        "close_last": 59546.83
+        "latest_time_utc": "2026-12-03T13:00:00.000Z",
+        "close_last": 51338.55
       }
     },
     "ytd": {
       "ok": true,
       "version": "dash-2025-08-31-atomic-03",
       "summary": {
-        "count": 16796,
-        "latest_time_utc": "2026-12-02T10:00:00.000Z",
-        "close_last": 59546.83
+        "count": 16823,
+        "latest_time_utc": "2026-12-03T13:00:00.000Z",
+        "close_last": 51338.55
       }
     },
     "2023": {
       "ok": true,
       "version": null,
       "summary": {
-        "count": 4422,
+        "count": 4395,
         "latest_time_utc": "2023-12-31T23:00:00.000Z",
         "close_last": 42389.77
       }
@@ -166,61 +166,61 @@
       }
     },
     "tier1": {
-      "generated_utc": "2026-12-02T10:58:47.373849+00:00",
+      "generated_utc": "2026-12-03T13:14:34.372615+00:00",
       "tier": "tier1",
       "price": {
         "source": "coinbase_spot",
-        "btc_usd": 59533.195,
-        "ts_utc": "2026-12-02T10:58:47.443241+00:00"
+        "btc_usd": 52069.155,
+        "ts_utc": "2026-12-03T13:14:34.426869+00:00"
       },
       "macro": {
         "dxy": {
           "symbol": "DX-Y.NYB",
-          "last": 104.777,
-          "prev": 104.721,
+          "last": 104.903,
+          "prev": 104.836,
           "currency": "USD",
           "exchangeName": "NYB",
           "instrumentType": "INDEX",
-          "ts_utc": "2026-12-02T10:58:47.584119+00:00"
+          "ts_utc": "2026-12-03T13:14:34.496073+00:00"
         },
         "us10y": {
           "symbol": "%5ETNX",
-          "last": 5.054,
-          "prev": 4.923,
+          "last": 5.076,
+          "prev": 5.054,
           "currency": "USD",
           "exchangeName": "CGI",
           "instrumentType": "INDEX",
-          "ts_utc": "2026-12-02T10:58:47.698308+00:00",
-          "last_yield_pct": 5.054,
-          "prev_yield_pct": 4.923
+          "ts_utc": "2026-12-03T13:14:34.553296+00:00",
+          "last_yield_pct": 5.076,
+          "prev_yield_pct": 5.054
         },
         "es_futures": {
           "symbol": "ES=F",
-          "last": 7397.5,
-          "prev": 7415.25,
+          "last": 7333.0,
+          "prev": 7414.75,
           "currency": "USD",
           "exchangeName": "CME",
           "instrumentType": "FUTURE",
-          "ts_utc": "2026-12-02T10:58:47.810828+00:00"
+          "ts_utc": "2026-12-03T13:14:34.611929+00:00"
         },
         "nq_futures": {
           "symbol": "NQ=F",
-          "last": 27280.75,
-          "prev": 27563.25,
+          "last": 27134.75,
+          "prev": 27415.0,
           "currency": "USD",
           "exchangeName": "CME",
           "instrumentType": "FUTURE",
-          "ts_utc": "2026-12-02T10:58:47.925653+00:00"
+          "ts_utc": "2026-12-03T13:14:34.685498+00:00"
         }
       },
       "funding": {
         "source": "okx_swap",
         "symbol": "BTC-USDT-SWAP",
-        "fundingRate": 8.1817328614e-05,
+        "fundingRate": 1.39584372781e-05,
         "nextFundingRate": null,
-        "ts_exchange_ms": 1796209084700,
-        "nextFundingTime_ms": 1796256000000,
-        "ts_utc": "2026-12-02T10:58:48.077350+00:00"
+        "ts_exchange_ms": 1796303653730,
+        "nextFundingTime_ms": 1796342400000,
+        "ts_utc": "2026-12-03T13:14:34.846092+00:00"
       },
       "etf_flows": {
         "status": "unavailable",
@@ -228,10 +228,10 @@
       },
       "note": "Tier-1: runtime BTC spot + macro + funding snapshot from external APIs.",
       "basis_vs_latest": {
-        "latest_close": 59546.83,
-        "spot_btc_usd": 59533.195,
-        "basis_abs": -13.635000000002037,
-        "basis_pct": -0.02289794435741086
+        "latest_close": 51338.55,
+        "spot_btc_usd": 52069.155,
+        "basis_abs": 730.6049999999959,
+        "basis_pct": 1.4231118720727327
       }
     }
   }
