@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-26T18:40:05.566652+00:00",
+  "generated_utc": "2026-12-26T22:27:12.311450+00:00",
   "tier": "tier1",
   "price": {
     "source": "coinbase_spot",
-    "btc_usd": 49660.64,
-    "ts_utc": "2026-12-26T18:40:05.607405+00:00",
+    "btc_usd": 49059.41,
+    "ts_utc": "2026-12-26T22:27:12.358259+00:00",
     "raw": {
       "data": {
-        "amount": "49660.64",
+        "amount": "49059.41",
         "base": "BTC",
         "currency": "USD"
       }
@@ -16,12 +16,12 @@
   "macro": {
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "last": 106.064,
+      "last": 106.124,
       "prev": 106.064,
       "currency": "USD",
       "exchangeName": "NYB",
       "instrumentType": "INDEX",
-      "ts_utc": "2026-12-26T18:40:05.681009+00:00"
+      "ts_utc": "2026-12-26T22:27:12.468406+00:00"
     },
     "us10y": {
       "symbol": "%5ETNX",
@@ -30,7 +30,7 @@
       "currency": "USD",
       "exchangeName": "CGI",
       "instrumentType": "INDEX",
-      "ts_utc": "2026-12-26T18:40:05.740176+00:00",
+      "ts_utc": "2026-12-26T22:27:12.568508+00:00",
       "last_yield_pct": 5.028,
       "prev_yield_pct": 5.028
     },
@@ -41,7 +41,7 @@
       "currency": "USD",
       "exchangeName": "CME",
       "instrumentType": "FUTURE",
-      "ts_utc": "2026-12-26T18:40:05.811307+00:00"
+      "ts_utc": "2026-12-26T22:27:12.640500+00:00"
     },
     "nq_futures": {
       "symbol": "NQ=F",
@@ -50,23 +50,23 @@
       "currency": "USD",
       "exchangeName": "CME",
       "instrumentType": "FUTURE",
-      "ts_utc": "2026-12-26T18:40:05.879739+00:00"
+      "ts_utc": "2026-12-26T22:27:12.713257+00:00"
     }
   },
   "funding": {
     "source": "okx_swap",
     "symbol": "BTC-USDT-SWAP",
-    "fundingRate": 5.080251651e-06,
+    "fundingRate": -3.2046727223e-06,
     "nextFundingRate": null,
-    "ts_exchange_ms": 1798310402885,
+    "ts_exchange_ms": 1798324029630,
     "nextFundingTime_ms": 1798358400000,
-    "ts_utc": "2026-12-26T18:40:06.017661+00:00",
+    "ts_utc": "2026-12-26T22:27:12.953766+00:00",
     "raw": {
       "code": "0",
       "data": [
         {
           "formulaType": "withRate",
-          "fundingRate": "0.0000050802516510",
+          "fundingRate": "-0.0000032046727223",
           "fundingTime": "1798329600000",
           "impactValue": "20000.0000000000000000",
           "instId": "BTC-USDT-SWAP",
@@ -77,11 +77,11 @@
           "minFundingRate": "-0.00375",
           "nextFundingRate": "",
           "nextFundingTime": "1798358400000",
-          "premium": "-0.0004708022147823",
+          "premium": "-0.0005456545877625",
           "prevFundingTime": "1798300800000",
           "settFundingRate": "0.0000128343683018",
           "settState": "settled",
-          "ts": "1798310402885"
+          "ts": "1798324029630"
         }
       ],
       "msg": ""
