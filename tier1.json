@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-27T23:55:48.214118+00:00",
+  "generated_utc": "2026-12-28T05:22:04.230879+00:00",
   "tier": "tier1",
   "price": {
     "source": "coinbase_spot",
-    "btc_usd": 49223.77,
-    "ts_utc": "2026-12-27T23:55:48.265291+00:00",
+    "btc_usd": 48289.95,
+    "ts_utc": "2026-12-28T05:22:04.261457+00:00",
     "raw": {
       "data": {
-        "amount": "49223.77",
+        "amount": "48289.95",
         "base": "BTC",
         "currency": "USD"
       }
@@ -15,59 +15,33 @@
   },
   "macro": {
     "dxy": {
-      "symbol": "DX-Y.NYB",
-      "last": 106.129,
-      "prev": 106.064,
-      "currency": "USD",
-      "exchangeName": "NYB",
-      "instrumentType": "INDEX",
-      "ts_utc": "2026-12-27T23:55:48.427737+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1h"
     },
     "us10y": {
-      "symbol": "%5ETNX",
-      "last": 5.028,
-      "prev": 5.028,
-      "currency": "USD",
-      "exchangeName": "CGI",
-      "instrumentType": "INDEX",
-      "ts_utc": "2026-12-27T23:55:48.638331+00:00",
-      "last_yield_pct": 5.028,
-      "prev_yield_pct": 5.028
+      "error": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=5d&interval=1h"
     },
     "es_futures": {
-      "symbol": "ES=F",
-      "last": 7472.25,
-      "prev": 7494.25,
-      "currency": "USD",
-      "exchangeName": "CME",
-      "instrumentType": "FUTURE",
-      "ts_utc": "2026-12-27T23:55:48.827955+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/ES=F?range=5d&interval=1h"
     },
     "nq_futures": {
-      "symbol": "NQ=F",
-      "last": 28116.75,
-      "prev": 28272.5,
-      "currency": "USD",
-      "exchangeName": "CME",
-      "instrumentType": "FUTURE",
-      "ts_utc": "2026-12-27T23:55:48.980937+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?range=5d&interval=1h"
     }
   },
   "funding": {
     "source": "okx_swap",
     "symbol": "BTC-USDT-SWAP",
-    "fundingRate": 2.42351547761e-05,
+    "fundingRate": 8.17444620912e-05,
     "nextFundingRate": null,
-    "ts_exchange_ms": 1798415724791,
-    "nextFundingTime_ms": 1798444800000,
-    "ts_utc": "2026-12-27T23:55:49.206156+00:00",
+    "ts_exchange_ms": 1798435287655,
+    "nextFundingTime_ms": 1798473600000,
+    "ts_utc": "2026-12-28T05:22:04.611113+00:00",
     "raw": {
       "code": "0",
       "data": [
         {
           "formulaType": "withRate",
-          "fundingRate": "0.0000242351547761",
-          "fundingTime": "1798416000000",
+          "fundingRate": "0.0000817444620912",
+          "fundingTime": "1798444800000",
           "impactValue": "20000.0000000000000000",
           "instId": "BTC-USDT-SWAP",
           "instType": "SWAP",
@@ -76,12 +50,12 @@
           "method": "current_period",
           "minFundingRate": "-0.00375",
           "nextFundingRate": "",
-          "nextFundingTime": "1798444800000",
-          "premium": "-0.0004915052857129",
-          "prevFundingTime": "1798387200000",
-          "settFundingRate": "-0.0000298809496217",
+          "nextFundingTime": "1798473600000",
+          "premium": "-0.0004097215755657",
+          "prevFundingTime": "1798416000000",
+          "settFundingRate": "0.0000234180066285",
           "settState": "settled",
-          "ts": "1798415724791"
+          "ts": "1798435287655"
         }
       ],
       "msg": ""
